@@ -241,7 +241,7 @@
   // ===========================================================================
 
   function accueil() {
-    var titre = contenu.querySelector("h1");
+    var titre = contenu.querySelector("h1:not(.titre-cours)");
     var liens = [];
     var total = 0, optionnel = 0;
 

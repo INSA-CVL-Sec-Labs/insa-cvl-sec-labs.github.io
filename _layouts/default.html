@@ -21,8 +21,10 @@
     <div class="container-lg px-3 my-5 markdown-body"
          {%- if page.course %} data-course="{{ page.course }}" data-course-title="{{ page.course_title }}" data-course-url="{{ accueil_cours | relative_url }}" data-page="{{ type_page }}"{% endif %}>
       {% if type_page == "lab" %}
-      <h1 class="titre-cours"><a href="{{ accueil_cours | relative_url }}">{{ page.course_title }}</a></h1>
-      {% elsif page.course == nil and site.title and site.title != page.title %}
+      <h1 class="titre-cours"><a href="{{ "/" | relative_url }}">{{ site.title }}</a> <span class="separateur">›</span> <a href="{{ accueil_cours | relative_url }}">{{ page.course_title }}</a></h1>
+      {% elsif type_page == "accueil" %}
+      <h1 class="titre-cours"><a href="{{ "/" | relative_url }}">{{ site.title }}</a></h1>
+      {% elsif site.title and site.title != page.title %}
       <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
       {% endif %}
 
