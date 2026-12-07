@@ -1,4 +1,4 @@
-Lab 31-A1 : Chasse : méthodologie et état de référence
+Lab 31-A1 : Chasse : méthodologie et état de référence [40 min]
 ===
 
 ## Objectifs
@@ -7,7 +7,7 @@ Lab 31-A1 : Chasse : méthodologie et état de référence
 * Comparer deux états (avant / après l'installation d'un logiciel légitime)
 * Découvrir le **_stacking_** (recherche des valeurs rares) et, en option, _Velociraptor_ en mode autonome
 
-Durée indicative : 40 minutes.
+**Durée** : 40 minutes
 
 Les labs avancés (A1 à A6) supposent les labs 31-1 à 31-29 réalisés. Ils restent des labs d'**observation** : les données d'attaque proviennent de jeux de données publics, ou bien vous observez sur **votre** VM les traces d'outils légitimes que vous installez et utilisez normalement.
 

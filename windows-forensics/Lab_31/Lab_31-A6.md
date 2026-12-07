@@ -1,4 +1,4 @@
-Lab 31-A6 : Outils de prise en main à distance (RMM)
+Lab 31-A6 : Outils de prise en main à distance (RMM) [35 min]
 ===
 
 ## Objectifs
@@ -6,7 +6,7 @@ Lab 31-A6 : Outils de prise en main à distance (RMM)
 * Retrouver ses traces : service, exécution, fichiers de configuration et de journalisation de l'éditeur, règles de pare-feu, connexions réseau
 * Comprendre pourquoi les attaquants détournent ces outils et comment les détecter
 
-Durée indicative : 35 minutes.
+**Durée** : 35 minutes
 
 Les outils de télémaintenance (_Remote Monitoring and Management_, RMM, et logiciels d'assistance à distance) sont signés, connus des antivirus comme légitimes et communiquent via les serveurs de l'éditeur, souvent autorisés par le pare-feu. Les groupes de rançongiciels et les escroqueries au faux support technique les utilisent pour garder un accès interactif et transférer des fichiers. Le projet [LOLRMM](https://lolrmm.io/) recense ces outils et leurs artéfacts.
 

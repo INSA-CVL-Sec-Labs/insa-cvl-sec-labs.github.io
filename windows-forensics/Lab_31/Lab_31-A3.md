@@ -1,4 +1,4 @@
-Lab 31-A3 : Chasse en mémoire
+Lab 31-A3 : Chasse en mémoire [40 min]
 ===
 
 ## Objectifs
@@ -7,7 +7,7 @@ Lab 31-A3 : Chasse en mémoire
 * Écrire une règle YARA simple et l'appliquer à la mémoire des processus (`windows.vadyarascan`)
 * Contrôler les services (`windows.svcscan`, `windows.malware.svcdiff`) et l'intégrité d'ETW (`windows.etwpatch`)
 
-Durée indicative : 40 minutes (hors téléchargement).
+**Durée** : 40 minutes (hors téléchargement)
 
 Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.28 ou ultérieure, commande `vol -f <copie> <plugin>`, voir [Lab 31-2](Lab_31-2.md)) :
 * **votre** copie, réalisée comme au [Lab 31-2](Lab_31-2.md) : vous savez ce qui y est légitime ;

@@ -1,4 +1,4 @@
-Lab 31-A4 : Rançongiciel : traces de préparation et d'impact
+Lab 31-A4 : Rançongiciel : traces de préparation et d'impact [30 min]
 ===
 
 ## Objectifs
@@ -6,7 +6,7 @@ Lab 31-A4 : Rançongiciel : traces de préparation et d'impact
 * Retrouver ces traces dans le _Prefetch_, les journaux et le journal des USN
 * Comprendre sur quels indicateurs reposent les détections de rançongiciels
 
-Durée indicative : 30 minutes.
+**Durée** : 30 minutes
 
 Aucun fichier n'est chiffré dans ce lab et aucun outil malveillant n'est utilisé : un rançongiciel détourne justement des commandes d'administration légitimes, et ce sont leurs traces qu'un analyste recherche lors d'un incident.
 

@@ -1,4 +1,4 @@
-Lab 31-A5 : Extorsion : traces de collecte et d'exfiltration
+Lab 31-A5 : Extorsion : traces de collecte et d'exfiltration [35 min]
 ===
 
 ## Objectifs
@@ -6,7 +6,7 @@ Lab 31-A5 : Extorsion : traces de collecte et d'exfiltration
 * Retrouver ces actions dans le _Prefetch_, l'_AmCache_, le journal des USN, SRUM et les fichiers de configuration
 * Identifier ce qui permet d'estimer **quoi**, **quand** et **combien** a été exfiltré
 
-Durée indicative : 35 minutes.
+**Durée** : 35 minutes
 
 Avant de chiffrer, la plupart des groupes de rançongiciels copient les données de la victime pour menacer de les publier. Ils utilisent pour cela des outils légitimes : archiveurs (_7-Zip_, _WinRAR_) et outils de synchronisation (_rclone_, _WinSCP_, clients de stockage en ligne). Ici, le transfert reste **local** : aucune donnée ne quitte la VM.
 

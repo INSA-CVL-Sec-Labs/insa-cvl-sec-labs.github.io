@@ -1,4 +1,4 @@
-Lab 31-A2 : Chasse dans des journaux d'émulations publiques
+Lab 31-A2 : Chasse dans des journaux d'émulations publiques [40 min]
 ===
 
 ## Objectifs
@@ -6,7 +6,7 @@ Lab 31-A2 : Chasse dans des journaux d'émulations publiques
 * Retrouver les événements caractéristiques : accès à LSASS (Sysmon 10), installation de service (7045), souscription WMI (Sysmon 19 à 21), exécution de _LOLBins_ (Sysmon 1)
 * Relier chaque observation à une technique MITRE ATT&CK
 
-Durée indicative : 40 minutes.
+**Durée** : 40 minutes
 
 Les journaux proviennent du projet [OTRF Security-Datasets](https://github.com/OTRF/Security-Datasets) (anciennement _Mordor_, documentation : [securitydatasets.com](https://securitydatasets.com/)) : des émulations de techniques ATT&CK ont été jouées dans un laboratoire (domaine `theshire.local`) et les journaux enregistrés. Aucune attaque n'est rejouée dans ce lab : vous analysez uniquement des enregistrements.
 
