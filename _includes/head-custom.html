@@ -14,6 +14,20 @@
   .duree-totale { font-size: 16px; }
   .duree-section { margin-left: 10px; padding: 1px 8px; border-radius: 10px; background: #ddf4ff; color: #0969da; font-size: 13px; font-weight: 600; vertical-align: middle; }
   .notes-compte { margin-left: 8px; color: #1a7f37; font-size: 13px; }
+  details.encadre { margin: 8px 0; padding: 6px 12px; border: 1px solid #d0d7de; border-radius: 6px; background: #f6f8fa; }
+  details.encadre > summary { cursor: pointer; font-weight: 600; }
+  details.encadre[open] > summary { margin-bottom: 6px; }
+  details.encadre-astuce { border-color: #9ccbf5; background: #eef6fd; }
+  details.encadre-astuce > summary { color: #0969da; }
+  details.encadre-solution { border-color: #9bd6a8; background: #eefaf1; }
+  details.encadre-solution > summary { color: #1a7f37; }
+  pre.avec-copie { position: relative; padding-right: 44px; }
+  .bouton-copier { position: absolute; top: 6px; right: 6px; display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; padding: 0; border: 1px solid #d0d7de; border-radius: 6px; background: #f6f8fa; color: #57606a; cursor: pointer; opacity: .6; }
+  pre.avec-copie:hover .bouton-copier, .bouton-copier:focus { opacity: 1; }
+  .bouton-copier:hover { background: #fff; color: #24292f; }
+  .bouton-copier.copie { opacity: 1; color: #1a7f37; border-color: #1a7f37; }
+  @media print { .bouton-copier { display: none !important; } }
   @media print { .notes-barre { display: none; } .notes-zone { border-left-width: 1px; } }
 </style>
+<script src="{{ '/assets/js/encadres.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>
 <script src="{{ '/assets/js/notes.js?v=' | append: site.github.build_revision | relative_url }}" defer></script>
