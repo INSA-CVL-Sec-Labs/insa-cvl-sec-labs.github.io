@@ -9,6 +9,8 @@ Lab 31-A3 : Chasse en mémoire [40 min]
 
 **Durée** : 40 minutes (hors téléchargement)
 
+Les résultats de _Volatility_ sont écrits en CSV (`-r csv`) dans `C:\Demo\Memoire` (à créer au préalable) pour être explorés dans _Timeline Explorer_.
+
 Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.28 ou ultérieure, commande `vol -f <copie> <plugin>`, voir [Lab 31-2](Lab_31-2.md)) :
 * **votre** copie, réalisée comme au [Lab 31-2](Lab_31-2.md) : vous savez ce qui y est légitime ;
 * une copie **publique** issue d'un cas d'entraînement, contenant une compromission réelle jouée en laboratoire : le cas [_The Stolen Szechuan Sauce_](https://dfirmadness.com/the-stolen-szechuan-sauce/) de _DFIR Madness_ (mémoire d'un poste _Windows 10_ et d'un contrôleur de domaine _Windows Server 2012_). À défaut, utiliser une image de [MemLabs](https://github.com/stuxnet999/MemLabs) (P. Abhiram Kumar, images _Windows 7_).
@@ -39,8 +41,8 @@ Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.2
     <details>
     <summary>Solution</summary>
     <pre>
-    vol -f memdump.raw windows.malware.psxview
-    vol -f &lt;copie_publique&gt; windows.malware.psxview
+    vol -r csv -f memdump.raw windows.malware.psxview > C:\Demo\Memoire\psxview_vm.csv
+    vol -r csv -f &lt;copie_publique&gt; windows.malware.psxview > C:\Demo\Memoire\psxview_public.csv
     </pre>
     </details>
 2. Que signifient les colonnes (_pslist_, _psscan_, _thrdscan_, _csrss_) ? Sur votre copie, quels processus n'apparaissent pas dans toutes les sources ? S'agit-il de processus terminés (colonne _Exit Time_) ?
@@ -55,16 +57,16 @@ Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.2
     <details>
     <summary>Solution</summary>
     <pre>
-    vol -f memdump.raw windows.malware.hollowprocesses
-    vol -f &lt;copie_publique&gt; windows.malware.hollowprocesses
+    vol -r csv -f memdump.raw windows.malware.hollowprocesses > C:\Demo\Memoire\hollowprocesses_vm.csv
+    vol -r csv -f &lt;copie_publique&gt; windows.malware.hollowprocesses > C:\Demo\Memoire\hollowprocesses_public.csv
     </pre>
     </details>
 2. Lancer `windows.malware.malfind` sur les deux copies (sortie CSV pour comparer). Combien de zones sont remontées sur chacune ? Quels processus de votre copie sont des faux positifs connus ([Lab 31-27](Lab_31-27.md)) ?
     <details>
     <summary>Solution</summary>
     <pre>
-    vol -r csv -f memdump.raw windows.malware.malfind > C:\Demo\malfind_vm.csv
-    vol -r csv -f &lt;copie_publique&gt; windows.malware.malfind > C:\Demo\malfind_public.csv
+    vol -r csv -f memdump.raw windows.malware.malfind > C:\Demo\Memoire\malfind_vm.csv
+    vol -r csv -f &lt;copie_publique&gt; windows.malware.malfind > C:\Demo\Memoire\malfind_public.csv
     </pre>
     </details>
 3. Sur la copie publique, établir pour chaque zone une grille de tri : nom et parent du processus attendus ([Lab 31-3](Lab_31-3.md)) ? Protection `PAGE_EXECUTE_READWRITE` ? En-tête `MZ` ou code exécutable dès le début ? Processus qui n'a aucune raison de compiler du code à la volée ? Quelles zones retenir ?
@@ -104,8 +106,8 @@ Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.2
     <details>
     <summary>Solution</summary>
     <pre>
-    vol -r csv -f &lt;copie_publique&gt; windows.svcscan > C:\Demo\svcscan_public.csv
-    vol -f memdump.raw windows.malware.svcdiff
+    vol -r csv -f &lt;copie_publique&gt; windows.svcscan > C:\Demo\Memoire\svcscan_public.csv
+    vol -r csv -f memdump.raw windows.malware.svcdiff > C:\Demo\Memoire\svcdiff_vm.csv
     </pre>
     <code>windows.malware.svcdiff</code> compare la liste chaînée des services et un balayage de la mémoire (<em>Windows 10</em> 15063 et ultérieurs, 64 bits) : un service présent dans le balayage mais absent de la liste a pu être dissimulé.
     </details>
@@ -113,8 +115,8 @@ Ce lab compare deux copies mémoire, analysées avec _Volatility 3_ (version 2.2
     <details>
     <summary>Solution</summary>
     <pre>
-    vol -f memdump.raw windows.etwpatch
-    vol -f &lt;copie_publique&gt; windows.etwpatch
+    vol -r csv -f memdump.raw windows.etwpatch > C:\Demo\Memoire\etwpatch_vm.csv
+    vol -r csv -f &lt;copie_publique&gt; windows.etwpatch > C:\Demo\Memoire\etwpatch_public.csv
     </pre>
     </details>
 
