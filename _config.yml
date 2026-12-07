@@ -1,1 +1,15 @@
 title: Labs
+lang: fr-FR
+
+# Un sous-site par cours : nom et dossier du cours, repris par _layouts/default.html
+defaults:
+  - scope:
+      path: "securite-reseau"
+    values:
+      course: securite-reseau
+      course_title: "Sécurité réseau avancée"
+  - scope:
+      path: "windows-forensics"
+    values:
+      course: windows-forensics
+      course_title: "Windows Forensics"
