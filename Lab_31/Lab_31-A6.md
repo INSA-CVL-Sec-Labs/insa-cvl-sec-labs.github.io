@@ -88,6 +88,6 @@ Les outils de télémaintenance (_Remote Monitoring and Management_, RMM, et log
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-A5.md">⬅️ Précédent</a>
+        <a href="Lab_31-A5.html">⬅️ Précédent</a>
     </span> 
 </p>

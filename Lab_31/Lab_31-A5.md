@@ -112,9 +112,9 @@ Désinstaller _7-Zip_ (Paramètres > Applications). Vérifier qu'il ne reste pas
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-A4.md">⬅️ Précédent</a>
+        <a href="Lab_31-A4.html">⬅️ Précédent</a>
     </span> 
     <span style="float: right;">
-        <a href="Lab_31-A6.md">Suivant ➡️</a>
+        <a href="Lab_31-A6.html">Suivant ➡️</a>
     </span>
 </p>

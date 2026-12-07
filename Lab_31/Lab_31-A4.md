@@ -134,9 +134,9 @@ Vérifier qu'aucun cliché de test ne subsiste et que les clichés antérieurs a
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-A3.md">⬅️ Précédent</a>
+        <a href="Lab_31-A3.html">⬅️ Précédent</a>
     </span> 
     <span style="float: right;">
-        <a href="Lab_31-A5.md">Suivant ➡️</a>
+        <a href="Lab_31-A5.html">Suivant ➡️</a>
     </span>
 </p>

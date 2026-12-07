@@ -157,9 +157,9 @@ Supprimer `C:\Demo\OTRF` à la fin du lab. Les jeux de données ne contiennent q
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-A1.md">⬅️ Précédent</a>
+        <a href="Lab_31-A1.html">⬅️ Précédent</a>
     </span> 
     <span style="float: right;">
-        <a href="Lab_31-A3.md">Suivant ➡️</a>
+        <a href="Lab_31-A3.html">Suivant ➡️</a>
     </span>
 </p>

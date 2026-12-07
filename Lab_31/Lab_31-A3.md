@@ -129,9 +129,9 @@ Supprimer les fichiers éventuellement extraits (`--dump`) et les sorties CSV. C
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-A2.md">⬅️ Précédent</a>
+        <a href="Lab_31-A2.html">⬅️ Précédent</a>
     </span> 
     <span style="float: right;">
-        <a href="Lab_31-A4.md">Suivant ➡️</a>
+        <a href="Lab_31-A4.html">Suivant ➡️</a>
     </span>
 </p>

@@ -1,0 +1,1548 @@
+Description: Collecte de toutes les targets KAPE (hors targets composées et désactivées)
+Author: John Doe
+Version: 1.0
+Id: d05fa38e-d386-4cb7-9a6c-7cc60bd65362
+RecreateDirectories: true
+Targets:
+    # Windows (102)
+    -
+        Name: $Bitmap
+        Category: Targets
+        Path: $Bitmap.tkape
+    -
+        Name: $Boot
+        Category: Targets
+        Path: $Boot.tkape
+    -
+        Name: $J
+        Category: Targets
+        Path: $J.tkape
+    -
+        Name: $LogFile
+        Category: Targets
+        Path: $LogFile.tkape
+    -
+        Name: $MFT
+        Category: Targets
+        Path: $MFT.tkape
+    -
+        Name: $MFTMirr
+        Category: Targets
+        Path: $MFTMirr.tkape
+    -
+        Name: $SDS
+        Category: Targets
+        Path: $SDS.tkape
+    -
+        Name: $T
+        Category: Targets
+        Path: $T.tkape
+    -
+        Name: ActiveDirectoryNTDS
+        Category: Targets
+        Path: ActiveDirectoryNTDS.tkape
+    -
+        Name: ActiveDirectorySysvol
+        Category: Targets
+        Path: ActiveDirectorySysvol.tkape
+    -
+        Name: Amcache
+        Category: Targets
+        Path: Amcache.tkape
+    -
+        Name: AppCompatPCA
+        Category: Targets
+        Path: AppCompatPCA.tkape
+    -
+        Name: ApplicationEvents
+        Category: Targets
+        Path: ApplicationEvents.tkape
+    -
+        Name: AppXPackages
+        Category: Targets
+        Path: AppXPackages.tkape
+    -
+        Name: BCD
+        Category: Targets
+        Path: BCD.tkape
+    -
+        Name: BITS
+        Category: Targets
+        Path: BITS.tkape
+    -
+        Name: CapabilityAccessManager
+        Category: Targets
+        Path: CapabilityAccessManager.tkape
+    -
+        Name: CertUtil
+        Category: Targets
+        Path: CertUtil.tkape
+    -
+        Name: Debian
+        Category: Targets
+        Path: Debian.tkape
+    -
+        Name: Drivers
+        Category: Targets
+        Path: Drivers.tkape
+    -
+        Name: EncapsulationLogging
+        Category: Targets
+        Path: EncapsulationLogging.tkape
+    -
+        Name: EventLogs-RDP
+        Category: Targets
+        Path: EventLogs-RDP.tkape
+    -
+        Name: EventLogs
+        Category: Targets
+        Path: EventLogs.tkape
+    -
+        Name: EventTraceLogs
+        Category: Targets
+        Path: EventTraceLogs.tkape
+    -
+        Name: EventTranscriptDB
+        Category: Targets
+        Path: EventTranscriptDB.tkape
+    -
+        Name: ExchangeClientAccess
+        Category: Targets
+        Path: ExchangeClientAccess.tkape
+    -
+        Name: ExchangeCve-2021-26855
+        Category: Targets
+        Path: ExchangeCve-2021-26855.tkape
+    -
+        Name: ExchangeSetupLog
+        Category: Targets
+        Path: ExchangeSetupLog.tkape
+    -
+        Name: ExchangeTransport
+        Category: Targets
+        Path: ExchangeTransport.tkape
+    -
+        Name: GroupPolicy
+        Category: Targets
+        Path: GroupPolicy.tkape
+    -
+        Name: HostsFile
+        Category: Targets
+        Path: HostsFile.tkape
+    -
+        Name: IconCacheDB
+        Category: Targets
+        Path: IconCacheDB.tkape
+    -
+        Name: IISConfiguration
+        Category: Targets
+        Path: IISConfiguration.tkape
+    -
+        Name: ImpacketSMBExec
+        Category: Targets
+        Path: ImpacketSMBExec.tkape
+    -
+        Name: JumpLists
+        Category: Targets
+        Path: JumpLists.tkape
+    -
+        Name: Kali
+        Category: Targets
+        Path: Kali.tkape
+    -
+        Name: LinuxOnWindowsProfileFiles
+        Category: Targets
+        Path: LinuxOnWindowsProfileFiles.tkape
+    -
+        Name: LNKFilesAndJumpLists
+        Category: Targets
+        Path: LNKFilesAndJumpLists.tkape
+    -
+        Name: LogFiles
+        Category: Targets
+        Path: LogFiles.tkape
+    -
+        Name: MemoryFiles
+        Category: Targets
+        Path: MemoryFiles.tkape
+    -
+        Name: MicrosoftOfficeBackstage
+        Category: Targets
+        Path: MicrosoftOfficeBackstage.tkape
+    -
+        Name: MOF
+        Category: Targets
+        Path: MOF.tkape
+    -
+        Name: NETCLRUsageLogs
+        Category: Targets
+        Path: NETCLRUsageLogs.tkape
+    -
+        Name: Notepad
+        Category: Targets
+        Path: Notepad.tkape
+    -
+        Name: OfficeAutosave
+        Category: Targets
+        Path: OfficeAutosave.tkape
+    -
+        Name: OfficeDiagnostics
+        Category: Targets
+        Path: OfficeDiagnostics.tkape
+    -
+        Name: OfficeDocumentCache
+        Category: Targets
+        Path: OfficeDocumentCache.tkape
+    -
+        Name: openSUSE
+        Category: Targets
+        Path: openSUSE.tkape
+    -
+        Name: PerfLogs
+        Category: Targets
+        Path: PerfLogs.tkape
+    -
+        Name: PowerShell7Config
+        Category: Targets
+        Path: PowerShell7Config.tkape
+    -
+        Name: PowerShellTranscripts
+        Category: Targets
+        Path: PowerShellTranscripts.tkape
+    -
+        Name: Prefetch
+        Category: Targets
+        Path: Prefetch.tkape
+    -
+        Name: ProgramData
+        Category: Targets
+        Path: ProgramData.tkape
+    -
+        Name: PushNotification
+        Category: Targets
+        Path: PushNotification.tkape
+    -
+        Name: QuickAssist
+        Category: Targets
+        Path: QuickAssist.tkape
+    -
+        Name: RDPCache
+        Category: Targets
+        Path: RDPCache.tkape
+    -
+        Name: RDPJumplist
+        Category: Targets
+        Path: RDPJumplist.tkape
+    -
+        Name: RDPLogs
+        Category: Targets
+        Path: RDPLogs.tkape
+    -
+        Name: RecentFileCache
+        Category: Targets
+        Path: RecentFileCache.tkape
+    -
+        Name: RecentFolders
+        Category: Targets
+        Path: RecentFolders.tkape
+    -
+        Name: RecycleBin_DataFiles
+        Category: Targets
+        Path: RecycleBin_DataFiles.tkape
+    -
+        Name: RecycleBin_InfoFiles
+        Category: Targets
+        Path: RecycleBin_InfoFiles.tkape
+    -
+        Name: RegistryHivesMSIXApps
+        Category: Targets
+        Path: RegistryHivesMSIXApps.tkape
+    -
+        Name: RegistryHivesOther
+        Category: Targets
+        Path: RegistryHivesOther.tkape
+    -
+        Name: RegistryHivesSystem
+        Category: Targets
+        Path: RegistryHivesSystem.tkape
+    -
+        Name: RegistryHivesUser
+        Category: Targets
+        Path: RegistryHivesUser.tkape
+    -
+        Name: RoamingProfile
+        Category: Targets
+        Path: RoamingProfile.tkape
+    -
+        Name: SCCMClientLogs
+        Category: Targets
+        Path: SCCMClientLogs.tkape
+    -
+        Name: ScheduledTasks
+        Category: Targets
+        Path: ScheduledTasks.tkape
+    -
+        Name: SDB
+        Category: Targets
+        Path: SDB.tkape
+    -
+        Name: SignatureCatalog
+        Category: Targets
+        Path: SignatureCatalog.tkape
+    -
+        Name: SnipAndSketch
+        Category: Targets
+        Path: SnipAndSketch.tkape
+    -
+        Name: SnippingTool
+        Category: Targets
+        Path: SnippingTool.tkape
+    -
+        Name: SRUM
+        Category: Targets
+        Path: SRUM.tkape
+    -
+        Name: StartupFolders
+        Category: Targets
+        Path: StartupFolders.tkape
+    -
+        Name: StartupInfo
+        Category: Targets
+        Path: StartupInfo.tkape
+    -
+        Name: SUM
+        Category: Targets
+        Path: SUM.tkape
+    -
+        Name: SUSELinuxEnterpriseServer
+        Category: Targets
+        Path: SUSELinuxEnterpriseServer.tkape
+    -
+        Name: Syscache
+        Category: Targets
+        Path: Syscache.tkape
+    -
+        Name: ThumbCache
+        Category: Targets
+        Path: ThumbCache.tkape
+    -
+        Name: Ubuntu
+        Category: Targets
+        Path: Ubuntu.tkape
+    -
+        Name: USBDevicesLogs
+        Category: Targets
+        Path: USBDevicesLogs.tkape
+    -
+        Name: UsersFolders
+        Category: Targets
+        Path: UsersFolders.tkape
+    -
+        Name: VirtualDisks
+        Category: Targets
+        Path: VirtualDisks.tkape
+    -
+        Name: WBEM
+        Category: Targets
+        Path: WBEM.tkape
+    -
+        Name: WER
+        Category: Targets
+        Path: WER.tkape
+    -
+        Name: WindowsApp
+        Category: Targets
+        Path: WindowsApp.tkape
+    -
+        Name: WindowsCopilotRecall
+        Category: Targets
+        Path: WindowsCopilotRecall.tkape
+    -
+        Name: WindowsFirewall
+        Category: Targets
+        Path: WindowsFirewall.tkape
+    -
+        Name: WindowsHello
+        Category: Targets
+        Path: WindowsHello.tkape
+    -
+        Name: WindowsIndexSearch
+        Category: Targets
+        Path: WindowsIndexSearch.tkape
+    -
+        Name: WindowsMailCalendar
+        Category: Targets
+        Path: WindowsMailCalendar.tkape
+    -
+        Name: WindowsNetwork
+        Category: Targets
+        Path: WindowsNetwork.tkape
+    -
+        Name: WindowsNotificationsDB
+        Category: Targets
+        Path: WindowsNotificationsDB.tkape
+    -
+        Name: WindowsOSUpgradeArtifacts
+        Category: Targets
+        Path: WindowsOSUpgradeArtifacts.tkape
+    -
+        Name: WindowsPowerDiagnostics
+        Category: Targets
+        Path: WindowsPowerDiagnostics.tkape
+    -
+        Name: WindowsServerDNSAndDHCP
+        Category: Targets
+        Path: WindowsServerDNSAndDHCP.tkape
+    -
+        Name: WindowsSubsystemforAndroid
+        Category: Targets
+        Path: WindowsSubsystemforAndroid.tkape
+    -
+        Name: WindowsTelemetryDiagnosticsLegacy
+        Category: Targets
+        Path: WindowsTelemetryDiagnosticsLegacy.tkape
+    -
+        Name: WindowsTimeline
+        Category: Targets
+        Path: WindowsTimeline.tkape
+    -
+        Name: WindowsUpdate
+        Category: Targets
+        Path: WindowsUpdate.tkape
+    -
+        Name: XPRestorePoints
+        Category: Targets
+        Path: XPRestorePoints.tkape
+    # Logs (7)
+    -
+        Name: ApacheAccessLog
+        Category: Targets
+        Path: ApacheAccessLog.tkape
+    -
+        Name: IISLogFiles
+        Category: Targets
+        Path: IISLogFiles.tkape
+    -
+        Name: ManageEngineLogs
+        Category: Targets
+        Path: ManageEngineLogs.tkape
+    -
+        Name: MongoDBLogs
+        Category: Targets
+        Path: MongoDBLogs.tkape
+    -
+        Name: MSSQLErrorLog
+        Category: Targets
+        Path: MSSQLErrorLog.tkape
+    -
+        Name: NGINXLogs
+        Category: Targets
+        Path: NGINXLogs.tkape
+    -
+        Name: PowerShellConsole
+        Category: Targets
+        Path: PowerShellConsole.tkape
+    # Browsers (31)
+    -
+        Name: 360SecureBrowser
+        Category: Targets
+        Path: 360SecureBrowser.tkape
+    -
+        Name: Arc
+        Category: Targets
+        Path: Arc.tkape
+    -
+        Name: BraveBrowser
+        Category: Targets
+        Path: BraveBrowser.tkape
+    -
+        Name: BrowserCache
+        Category: Targets
+        Path: BrowserCache.tkape
+    -
+        Name: Chrome
+        Category: Targets
+        Path: Chrome.tkape
+    -
+        Name: ChromeBeta
+        Category: Targets
+        Path: ChromeBeta.tkape
+    -
+        Name: ChromeDev
+        Category: Targets
+        Path: ChromeDev.tkape
+    -
+        Name: ChromeExtension_Metadata
+        Category: Targets
+        Path: ChromeExtension_Metadata.tkape
+    -
+        Name: ChromeExtensions
+        Category: Targets
+        Path: ChromeExtensions.tkape
+    -
+        Name: ChromeFileSystem
+        Category: Targets
+        Path: ChromeFileSystem.tkape
+    -
+        Name: ChromeSxS
+        Category: Targets
+        Path: ChromeSxS.tkape
+    -
+        Name: Chromium
+        Category: Targets
+        Path: Chromium.tkape
+    -
+        Name: CocCoc
+        Category: Targets
+        Path: CocCoc.tkape
+    -
+        Name: Edge
+        Category: Targets
+        Path: Edge.tkape
+    -
+        Name: EdgeBetaChromium
+        Category: Targets
+        Path: EdgeBetaChromium.tkape
+    -
+        Name: EdgeChromium
+        Category: Targets
+        Path: EdgeChromium.tkape
+    -
+        Name: EdgeChromiumExtensions
+        Category: Targets
+        Path: EdgeChromiumExtensions.tkape
+    -
+        Name: EdgeDevChromium
+        Category: Targets
+        Path: EdgeDevChromium.tkape
+    -
+        Name: EdgeFileSystem
+        Category: Targets
+        Path: EdgeFileSystem.tkape
+    -
+        Name: EdgeSxSChromium
+        Category: Targets
+        Path: EdgeSxSChromium.tkape
+    -
+        Name: Firefox
+        Category: Targets
+        Path: Firefox.tkape
+    -
+        Name: InternetExplorer
+        Category: Targets
+        Path: InternetExplorer.tkape
+    -
+        Name: Opera
+        Category: Targets
+        Path: Opera.tkape
+    -
+        Name: PrismaAccessBrowser
+        Category: Targets
+        Path: PrismaAccessBrowser.tkape
+    -
+        Name: PuffinSecureBrowser
+        Category: Targets
+        Path: PuffinSecureBrowser.tkape
+    -
+        Name: QQBrowser
+        Category: Targets
+        Path: QQBrowser.tkape
+    -
+        Name: Supermium
+        Category: Targets
+        Path: Supermium.tkape
+    -
+        Name: UCBrowser
+        Category: Targets
+        Path: UCBrowser.tkape
+    -
+        Name: Vivaldi
+        Category: Targets
+        Path: Vivaldi.tkape
+    -
+        Name: WaveBrowser
+        Category: Targets
+        Path: WaveBrowser.tkape
+    -
+        Name: Yandex
+        Category: Targets
+        Path: Yandex.tkape
+    # Apps (198)
+    -
+        Name: 1Password
+        Category: Targets
+        Path: 1Password.tkape
+    -
+        Name: 4KVideoDownloader
+        Category: Targets
+        Path: 4KVideoDownloader.tkape
+    -
+        Name: AccessRemotePC
+        Category: Targets
+        Path: AccessRemotePC.tkape
+    -
+        Name: AceText
+        Category: Targets
+        Path: AceText.tkape
+    -
+        Name: AcronisTrueImage
+        Category: Targets
+        Path: AcronisTrueImage.tkape
+    -
+        Name: Action1
+        Category: Targets
+        Path: Action1.tkape
+    -
+        Name: AdvancedIPScanner
+        Category: Targets
+        Path: AdvancedIPScanner.tkape
+    -
+        Name: AdvancedPortScanner
+        Category: Targets
+        Path: AdvancedPortScanner.tkape
+    -
+        Name: AgentRansack
+        Category: Targets
+        Path: AgentRansack.tkape
+    -
+        Name: Alpemix
+        Category: Targets
+        Path: Alpemix.tkape
+    -
+        Name: Ammyy
+        Category: Targets
+        Path: Ammyy.tkape
+    -
+        Name: AnyDesk
+        Category: Targets
+        Path: AnyDesk.tkape
+    -
+        Name: AsperaConnect
+        Category: Targets
+        Path: AsperaConnect.tkape
+    -
+        Name: Aspia
+        Category: Targets
+        Path: Aspia.tkape
+    -
+        Name: AteraAgent
+        Category: Targets
+        Path: AteraAgent.tkape
+    -
+        Name: BoxDrive_Metadata
+        Category: Targets
+        Path: BoxDrive_Metadata.tkape
+    -
+        Name: BoxDrive_UserFiles
+        Category: Targets
+        Path: BoxDrive_UserFiles.tkape
+    -
+        Name: BreezeRMM
+        Category: Targets
+        Path: BreezeRMM.tkape
+    -
+        Name: ChatGPT
+        Category: Targets
+        Path: ChatGPT.tkape
+    -
+        Name: Chocolatey
+        Category: Targets
+        Path: Chocolatey.tkape
+    -
+        Name: CiscoJabber
+        Category: Targets
+        Path: CiscoJabber.tkape
+    -
+        Name: ClaudeCode
+        Category: Targets
+        Path: ClaudeCode.tkape
+    -
+        Name: Cline
+        Category: Targets
+        Path: Cline.tkape
+    -
+        Name: ClipboardMaster
+        Category: Targets
+        Path: ClipboardMaster.tkape
+    -
+        Name: ConfluenceLogs
+        Category: Targets
+        Path: ConfluenceLogs.tkape
+    -
+        Name: Controlio
+        Category: Targets
+        Path: Controlio.tkape
+    -
+        Name: ControlR
+        Category: Targets
+        Path: ControlR.tkape
+    -
+        Name: Cursor
+        Category: Targets
+        Path: Cursor.tkape
+    -
+        Name: DeveloperCloudCredentials
+        Category: Targets
+        Path: DeveloperCloudCredentials.tkape
+    -
+        Name: DirectoryOpus
+        Category: Targets
+        Path: DirectoryOpus.tkape
+    -
+        Name: Discord
+        Category: Targets
+        Path: Discord.tkape
+    -
+        Name: DoubleCommander
+        Category: Targets
+        Path: DoubleCommander.tkape
+    -
+        Name: Dropbox_Metadata
+        Category: Targets
+        Path: Dropbox_Metadata.tkape
+    -
+        Name: Dropbox_UserFiles
+        Category: Targets
+        Path: Dropbox_UserFiles.tkape
+    -
+        Name: DWAgent
+        Category: Targets
+        Path: DWAgent.tkape
+    -
+        Name: EFCommander
+        Category: Targets
+        Path: EFCommander.tkape
+    -
+        Name: Evernote
+        Category: Targets
+        Path: Evernote.tkape
+    -
+        Name: Everything (VoidTools)
+        Category: Targets
+        Path: Everything (VoidTools).tkape
+    -
+        Name: FaronicsDeepFreeze
+        Category: Targets
+        Path: FaronicsDeepFreeze.tkape
+    -
+        Name: FaronicsDeploy
+        Category: Targets
+        Path: FaronicsDeploy.tkape
+    -
+        Name: FastStoneImageViewer
+        Category: Targets
+        Path: FastStoneImageViewer.tkape
+    -
+        Name: Fences
+        Category: Targets
+        Path: Fences.tkape
+    -
+        Name: FileZillaClient
+        Category: Targets
+        Path: FileZillaClient.tkape
+    -
+        Name: FileZillaServer
+        Category: Targets
+        Path: FileZillaServer.tkape
+    -
+        Name: FleetDeck
+        Category: Targets
+        Path: FleetDeck.tkape
+    -
+        Name: FortiClientVPN
+        Category: Targets
+        Path: FortiClientVPN.tkape
+    -
+        Name: FreeCommander
+        Category: Targets
+        Path: FreeCommander.tkape
+    -
+        Name: FreeDownloadManager
+        Category: Targets
+        Path: FreeDownloadManager.tkape
+    -
+        Name: FreeFileSync
+        Category: Targets
+        Path: FreeFileSync.tkape
+    -
+        Name: Freshservice
+        Category: Targets
+        Path: Freshservice.tkape
+    -
+        Name: GeminiCLI
+        Category: Targets
+        Path: GeminiCLI.tkape
+    -
+        Name: GetScreen
+        Category: Targets
+        Path: GetScreen.tkape
+    -
+        Name: GitHubCopilot
+        Category: Targets
+        Path: GitHubCopilot.tkape
+    -
+        Name: GLPIAgent
+        Category: Targets
+        Path: GLPIAgent.tkape
+    -
+        Name: GoogleDrive_Metadata
+        Category: Targets
+        Path: GoogleDrive_Metadata.tkape
+    -
+        Name: GoogleDriveBackupSync_UserFiles
+        Category: Targets
+        Path: GoogleDriveBackupSync_UserFiles.tkape
+    -
+        Name: GoogleEarth
+        Category: Targets
+        Path: GoogleEarth.tkape
+    -
+        Name: GoreloRMM
+        Category: Targets
+        Path: GoreloRMM.tkape
+    -
+        Name: GoToMyPC
+        Category: Targets
+        Path: GoToMyPC.tkape
+    -
+        Name: HancomOffice
+        Category: Targets
+        Path: HancomOffice.tkape
+    -
+        Name: HeidiSQL
+        Category: Targets
+        Path: HeidiSQL.tkape
+    -
+        Name: HexChat
+        Category: Targets
+        Path: HexChat.tkape
+    -
+        Name: HopToDesk
+        Category: Targets
+        Path: HopToDesk.tkape
+    -
+        Name: IceChat
+        Category: Targets
+        Path: IceChat.tkape
+    -
+        Name: IDrive
+        Category: Targets
+        Path: IDrive.tkape
+    -
+        Name: ImgBurn
+        Category: Targets
+        Path: ImgBurn.tkape
+    -
+        Name: ImmyBot
+        Category: Targets
+        Path: ImmyBot.tkape
+    -
+        Name: InvGate
+        Category: Targets
+        Path: InvGate.tkape
+    -
+        Name: IrfanView
+        Category: Targets
+        Path: IrfanView.tkape
+    -
+        Name: ISLOnline
+        Category: Targets
+        Path: ISLOnline.tkape
+    -
+        Name: ITarian
+        Category: Targets
+        Path: ITarian.tkape
+    -
+        Name: iTunesBackup
+        Category: Targets
+        Path: iTunesBackup.tkape
+    -
+        Name: JavaWebCache
+        Category: Targets
+        Path: JavaWebCache.tkape
+    -
+        Name: JDownloader2
+        Category: Targets
+        Path: JDownloader2.tkape
+    -
+        Name: KakaoTalk
+        Category: Targets
+        Path: KakaoTalk.tkape
+    -
+        Name: KakaoTalk_Media
+        Category: Targets
+        Path: KakaoTalk_Media.tkape
+    -
+        Name: Kaseya
+        Category: Targets
+        Path: Kaseya.tkape
+    -
+        Name: Keepass
+        Category: Targets
+        Path: Keepass.tkape
+    -
+        Name: KeepassXC
+        Category: Targets
+        Path: KeepassXC.tkape
+    -
+        Name: Kopia
+        Category: Targets
+        Path: Kopia.tkape
+    -
+        Name: Level
+        Category: Targets
+        Path: Level.tkape
+    -
+        Name: LocalXpose
+        Category: Targets
+        Path: LocalXpose.tkape
+    -
+        Name: LogMeIn
+        Category: Targets
+        Path: LogMeIn.tkape
+    -
+        Name: MacriumReflect
+        Category: Targets
+        Path: MacriumReflect.tkape
+    -
+        Name: Mattermost
+        Category: Targets
+        Path: Mattermost.tkape
+    -
+        Name: MediaMonkey
+        Category: Targets
+        Path: MediaMonkey.tkape
+    -
+        Name: Megasync
+        Category: Targets
+        Path: Megasync.tkape
+    -
+        Name: MeshAgent
+        Category: Targets
+        Path: MeshAgent.tkape
+    -
+        Name: MicrosoftAzureCopy
+        Category: Targets
+        Path: MicrosoftAzureCopy.tkape
+    -
+        Name: MicrosoftOneNote
+        Category: Targets
+        Path: MicrosoftOneNote.tkape
+    -
+        Name: MicrosoftStickyNotes
+        Category: Targets
+        Path: MicrosoftStickyNotes.tkape
+    -
+        Name: MicrosoftTeams
+        Category: Targets
+        Path: MicrosoftTeams.tkape
+    -
+        Name: MicrosoftToDo
+        Category: Targets
+        Path: MicrosoftToDo.tkape
+    -
+        Name: MidnightCommander
+        Category: Targets
+        Path: MidnightCommander.tkape
+    -
+        Name: mIRC
+        Category: Targets
+        Path: mIRC.tkape
+    -
+        Name: MobaXTerm
+        Category: Targets
+        Path: MobaXTerm.tkape
+    -
+        Name: Monitic
+        Category: Targets
+        Path: Monitic.tkape
+    -
+        Name: MouseWithoutBorders
+        Category: Targets
+        Path: MouseWithoutBorders.tkape
+    -
+        Name: mRemoteNG
+        Category: Targets
+        Path: mRemoteNG.tkape
+    -
+        Name: MstyDatabase
+        Category: Targets
+        Path: MstyDatabase.tkape
+    -
+        Name: MultiCommander
+        Category: Targets
+        Path: MultiCommander.tkape
+    -
+        Name: Nessus
+        Category: Targets
+        Path: Nessus.tkape
+    -
+        Name: NetBird
+        Category: Targets
+        Path: NetBird.tkape
+    -
+        Name: NetLockRMM
+        Category: Targets
+        Path: NetLockRMM.tkape
+    -
+        Name: NetMonitorforEmployeesProfessional
+        Category: Targets
+        Path: NetMonitorforEmployeesProfessional.tkape
+    -
+        Name: Ninite
+        Category: Targets
+        Path: Ninite.tkape
+    -
+        Name: Notepad++
+        Category: Targets
+        Path: Notepad++.tkape
+    -
+        Name: Notion
+        Category: Targets
+        Path: Notion.tkape
+    -
+        Name: NPKI
+        Category: Targets
+        Path: NPKI.tkape
+    -
+        Name: NVDA
+        Category: Targets
+        Path: NVDA.tkape
+    -
+        Name: OneCommander
+        Category: Targets
+        Path: OneCommander.tkape
+    -
+        Name: OneDrive_Metadata
+        Category: Targets
+        Path: OneDrive_Metadata.tkape
+    -
+        Name: OneDrive_UserFiles
+        Category: Targets
+        Path: OneDrive_UserFiles.tkape
+    -
+        Name: OpenAICodex
+        Category: Targets
+        Path: OpenAICodex.tkape
+    -
+        Name: OpenCode
+        Category: Targets
+        Path: OpenCode.tkape
+    -
+        Name: OpenSSHClient
+        Category: Targets
+        Path: OpenSSHClient.tkape
+    -
+        Name: OpenSSHServer
+        Category: Targets
+        Path: OpenSSHServer.tkape
+    -
+        Name: OpenVPNClient
+        Category: Targets
+        Path: OpenVPNClient.tkape
+    -
+        Name: OpsBridgeAgent
+        Category: Targets
+        Path: OpsBridgeAgent.tkape
+    -
+        Name: OutlookPSTOST
+        Category: Targets
+        Path: OutlookPSTOST.tkape
+    -
+        Name: PaloAlto
+        Category: Targets
+        Path: PaloAlto.tkape
+    -
+        Name: pCloudDatabase
+        Category: Targets
+        Path: pCloudDatabase.tkape
+    -
+        Name: PDQConnect
+        Category: Targets
+        Path: PDQConnect.tkape
+    -
+        Name: PDQDeploy
+        Category: Targets
+        Path: PDQDeploy.tkape
+    -
+        Name: PeaZip
+        Category: Targets
+        Path: PeaZip.tkape
+    -
+        Name: ProtonVPN
+        Category: Targets
+        Path: ProtonVPN.tkape
+    -
+        Name: PulseSecure
+        Category: Targets
+        Path: PulseSecure.tkape
+    -
+        Name: Q-Dir
+        Category: Targets
+        Path: Q-Dir.tkape
+    -
+        Name: QFinderPro (QNAP)
+        Category: Targets
+        Path: QFinderPro (QNAP).tkape
+    -
+        Name: QlikSense
+        Category: Targets
+        Path: QlikSense.tkape
+    -
+        Name: Radmin
+        Category: Targets
+        Path: Radmin.tkape
+    -
+        Name: RcloneConf
+        Category: Targets
+        Path: RcloneConf.tkape
+    -
+        Name: RDCMan
+        Category: Targets
+        Path: RDCMan.tkape
+    -
+        Name: Remcos
+        Category: Targets
+        Path: Remcos.tkape
+    -
+        Name: RemoteDesktopManager
+        Category: Targets
+        Path: RemoteDesktopManager.tkape
+    -
+        Name: Remotely
+        Category: Targets
+        Path: Remotely.tkape
+    -
+        Name: RemoteManipulatorSystem
+        Category: Targets
+        Path: RemoteManipulatorSystem.tkape
+    -
+        Name: RemoteRipple
+        Category: Targets
+        Path: RemoteRipple.tkape
+    -
+        Name: RemoteUtilities_app
+        Category: Targets
+        Path: RemoteUtilities_app.tkape
+    -
+        Name: RemSupp
+        Category: Targets
+        Path: RemSupp.tkape
+    -
+        Name: RMMmax
+        Category: Targets
+        Path: RMMmax.tkape
+    -
+        Name: Robo-FTP
+        Category: Targets
+        Path: Robo-FTP.tkape
+    -
+        Name: RooCode
+        Category: Targets
+        Path: RooCode.tkape
+    -
+        Name: RustDesk
+        Category: Targets
+        Path: RustDesk.tkape
+    -
+        Name: ScreenConnect
+        Category: Targets
+        Path: ScreenConnect.tkape
+    -
+        Name: Session
+        Category: Targets
+        Path: Session.tkape
+    -
+        Name: SetMePRO
+        Category: Targets
+        Path: SetMePRO.tkape
+    -
+        Name: ShareX
+        Category: Targets
+        Path: ShareX.tkape
+    -
+        Name: SiemensTIA
+        Category: Targets
+        Path: SiemensTIA.tkape
+    -
+        Name: Signal
+        Category: Targets
+        Path: Signal.tkape
+    -
+        Name: SimpleHelp
+        Category: Targets
+        Path: SimpleHelp.tkape
+    -
+        Name: Skype
+        Category: Targets
+        Path: Skype.tkape
+    -
+        Name: Slack
+        Category: Targets
+        Path: Slack.tkape
+    -
+        Name: Snagit
+        Category: Targets
+        Path: Snagit.tkape
+    -
+        Name: SoftPerfectNetscan
+        Category: Targets
+        Path: SoftPerfectNetscan.tkape
+    -
+        Name: SpeedCommander
+        Category: Targets
+        Path: SpeedCommander.tkape
+    -
+        Name: Splashtop
+        Category: Targets
+        Path: Splashtop.tkape
+    -
+        Name: SSHTunnelCommandArtifacts
+        Category: Targets
+        Path: SSHTunnelCommandArtifacts.tkape
+    -
+        Name: Steam
+        Category: Targets
+        Path: Steam.tkape
+    -
+        Name: SublimeText
+        Category: Targets
+        Path: SublimeText.tkape
+    -
+        Name: SugarSync
+        Category: Targets
+        Path: SugarSync.tkape
+    -
+        Name: SumatraPDF
+        Category: Targets
+        Path: SumatraPDF.tkape
+    -
+        Name: SupremoRemoteDesktop
+        Category: Targets
+        Path: SupremoRemoteDesktop.tkape
+    -
+        Name: Syncthing
+        Category: Targets
+        Path: Syncthing.tkape
+    -
+        Name: TablacusExplorer
+        Category: Targets
+        Path: TablacusExplorer.tkape
+    -
+        Name: Tailscale
+        Category: Targets
+        Path: Tailscale.tkape
+    -
+        Name: TeamViewerLogs
+        Category: Targets
+        Path: TeamViewerLogs.tkape
+    -
+        Name: Telegram
+        Category: Targets
+        Path: Telegram.tkape
+    -
+        Name: TeleportConnect
+        Category: Targets
+        Path: TeleportConnect.tkape
+    -
+        Name: TeraCopy
+        Category: Targets
+        Path: TeraCopy.tkape
+    -
+        Name: Teramind
+        Category: Targets
+        Path: Teramind.tkape
+    -
+        Name: Thunderbird
+        Category: Targets
+        Path: Thunderbird.tkape
+    -
+        Name: TiFLUX
+        Category: Targets
+        Path: TiFLUX.tkape
+    -
+        Name: TotalCommander
+        Category: Targets
+        Path: TotalCommander.tkape
+    -
+        Name: TreeSize
+        Category: Targets
+        Path: TreeSize.tkape
+    -
+        Name: TrustConnect
+        Category: Targets
+        Path: TrustConnect.tkape
+    -
+        Name: UEMS
+        Category: Targets
+        Path: UEMS.tkape
+    -
+        Name: Ultraviewer
+        Category: Targets
+        Path: Ultraviewer.tkape
+    -
+        Name: Veyon
+        Category: Targets
+        Path: Veyon.tkape
+    -
+        Name: Viber
+        Category: Targets
+        Path: Viber.tkape
+    -
+        Name: VirtualBoxConfig
+        Category: Targets
+        Path: VirtualBoxConfig.tkape
+    -
+        Name: VirtualBoxLogs
+        Category: Targets
+        Path: VirtualBoxLogs.tkape
+    -
+        Name: VirtualBoxMemory
+        Category: Targets
+        Path: VirtualBoxMemory.tkape
+    -
+        Name: VisualStudioCode
+        Category: Targets
+        Path: VisualStudioCode.tkape
+    -
+        Name: VIZOR
+        Category: Targets
+        Path: VIZOR.tkape
+    -
+        Name: VLC Media Player
+        Category: Targets
+        Path: VLC Media Player.tkape
+    -
+        Name: VMwareInventory
+        Category: Targets
+        Path: VMwareInventory.tkape
+    -
+        Name: VMwareMemory
+        Category: Targets
+        Path: VMwareMemory.tkape
+    -
+        Name: VNCLogs
+        Category: Targets
+        Path: VNCLogs.tkape
+    -
+        Name: WhatsApp
+        Category: Targets
+        Path: WhatsApp.tkape
+    -
+        Name: WhatsApp_Media
+        Category: Targets
+        Path: WhatsApp_Media.tkape
+    -
+        Name: WindowsYourPhone
+        Category: Targets
+        Path: WindowsYourPhone.tkape
+    -
+        Name: WinSCP
+        Category: Targets
+        Path: WinSCP.tkape
+    -
+        Name: Xeox
+        Category: Targets
+        Path: Xeox.tkape
+    -
+        Name: XYplorer
+        Category: Targets
+        Path: XYplorer.tkape
+    -
+        Name: ZohoAssist
+        Category: Targets
+        Path: ZohoAssist.tkape
+    -
+        Name: Zoom
+        Category: Targets
+        Path: Zoom.tkape
+    -
+        Name: ZScaler
+        Category: Targets
+        Path: ZScaler.tkape
+    # Antivirus (29)
+    -
+        Name: Avast
+        Category: Targets
+        Path: Avast.tkape
+    -
+        Name: AVG
+        Category: Targets
+        Path: AVG.tkape
+    -
+        Name: AviraAVLogs
+        Category: Targets
+        Path: AviraAVLogs.tkape
+    -
+        Name: Bitdefender
+        Category: Targets
+        Path: Bitdefender.tkape
+    -
+        Name: Combofix
+        Category: Targets
+        Path: Combofix.tkape
+    -
+        Name: CrowdStrikeFalcon
+        Category: Targets
+        Path: CrowdStrikeFalcon.tkape
+    -
+        Name: Cybereason
+        Category: Targets
+        Path: Cybereason.tkape
+    -
+        Name: Cylance
+        Category: Targets
+        Path: Cylance.tkape
+    -
+        Name: ElasticDefend
+        Category: Targets
+        Path: ElasticDefend.tkape
+    -
+        Name: Emsisoft
+        Category: Targets
+        Path: Emsisoft.tkape
+    -
+        Name: ESET
+        Category: Targets
+        Path: ESET.tkape
+    -
+        Name: FSecure
+        Category: Targets
+        Path: FSecure.tkape
+    -
+        Name: HitmanPro
+        Category: Targets
+        Path: HitmanPro.tkape
+    -
+        Name: Malwarebytes
+        Category: Targets
+        Path: Malwarebytes.tkape
+    -
+        Name: McAfee
+        Category: Targets
+        Path: McAfee.tkape
+    -
+        Name: McAfee_ePO
+        Category: Targets
+        Path: McAfee_ePO.tkape
+    -
+        Name: MicrosoftSafetyScanner
+        Category: Targets
+        Path: MicrosoftSafetyScanner.tkape
+    -
+        Name: RogueKiller
+        Category: Targets
+        Path: RogueKiller.tkape
+    -
+        Name: SecureAge
+        Category: Targets
+        Path: SecureAge.tkape
+    -
+        Name: SentinelOne
+        Category: Targets
+        Path: SentinelOne.tkape
+    -
+        Name: Sophos
+        Category: Targets
+        Path: Sophos.tkape
+    -
+        Name: SUPERAntiSpyware
+        Category: Targets
+        Path: SUPERAntiSpyware.tkape
+    -
+        Name: Symantec_AV_Logs
+        Category: Targets
+        Path: Symantec_AV_Logs.tkape
+    -
+        Name: TotalAV
+        Category: Targets
+        Path: TotalAV.tkape
+    -
+        Name: TrendMicro
+        Category: Targets
+        Path: TrendMicro.tkape
+    -
+        Name: VIPRE
+        Category: Targets
+        Path: VIPRE.tkape
+    -
+        Name: Webroot
+        Category: Targets
+        Path: Webroot.tkape
+    -
+        Name: WinDefendDetectionHist
+        Category: Targets
+        Path: WinDefendDetectionHist.tkape
+    -
+        Name: WindowsDefender
+        Category: Targets
+        Path: WindowsDefender.tkape
+    # P2P (17)
+    -
+        Name: BitTorrent
+        Category: Targets
+        Path: BitTorrent.tkape
+    -
+        Name: DC++
+        Category: Targets
+        Path: DC++.tkape
+    -
+        Name: eMule
+        Category: Targets
+        Path: eMule.tkape
+    -
+        Name: Freenet
+        Category: Targets
+        Path: Freenet.tkape
+    -
+        Name: FrostWire
+        Category: Targets
+        Path: FrostWire.tkape
+    -
+        Name: Gigatribe
+        Category: Targets
+        Path: Gigatribe.tkape
+    -
+        Name: NewsbinPro
+        Category: Targets
+        Path: NewsbinPro.tkape
+    -
+        Name: Newsleecher
+        Category: Targets
+        Path: Newsleecher.tkape
+    -
+        Name: Nicotine++
+        Category: Targets
+        Path: Nicotine++.tkape
+    -
+        Name: NZBGet
+        Category: Targets
+        Path: NZBGet.tkape
+    -
+        Name: qBittorrent
+        Category: Targets
+        Path: qBittorrent.tkape
+    -
+        Name: SABnbzd
+        Category: Targets
+        Path: SABnbzd.tkape
+    -
+        Name: Shareaza
+        Category: Targets
+        Path: Shareaza.tkape
+    -
+        Name: Soulseek
+        Category: Targets
+        Path: Soulseek.tkape
+    -
+        Name: Torrents
+        Category: Targets
+        Path: Torrents.tkape
+    -
+        Name: Usenet
+        Category: Targets
+        Path: Usenet.tkape
+    -
+        Name: uTorrent
+        Category: Targets
+        Path: uTorrent.tkape

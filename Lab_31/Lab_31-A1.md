@@ -139,9 +139,9 @@ Désinstaller le logiciel installé s'il n'est pas utile aux labs suivants (cons
 ---
 <p> 
     <span style="float: left;">
-        <a href="Lab_31-29.md">⬅️ Précédent</a>
+        <a href="Lab_31-29.html">⬅️ Précédent</a>
     </span> 
     <span style="float: right;">
-        <a href="Lab_31-A2.md">Suivant ➡️</a>
+        <a href="Lab_31-A2.html">Suivant ➡️</a>
     </span>
 </p>
