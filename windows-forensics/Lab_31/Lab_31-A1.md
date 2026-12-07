@@ -137,11 +137,12 @@ Désinstaller le logiciel installé s'il n'est pas utile aux labs suivants (cons
 4. Le résultat d'une chasse est une détection, une absence de détection documentée, ou une amélioration de la journalisation : laquelle obtenez-vous ici ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-29.html">⬅️ Précédent</a>
-    </span> 
+    </span>
     <span style="float: right;">
         <a href="Lab_31-A2.html">Suivant ➡️</a>
     </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>

@@ -110,11 +110,12 @@ Désinstaller _7-Zip_ (Paramètres > Applications). Vérifier qu'il ne reste pas
 4. Pourquoi l'inventaire des logiciels autorisés est-il une bonne défense contre ces outils pourtant légitimes ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-A4.html">⬅️ Précédent</a>
-    </span> 
+    </span>
     <span style="float: right;">
         <a href="Lab_31-A6.html">Suivant ➡️</a>
     </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>

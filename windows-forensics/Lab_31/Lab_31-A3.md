@@ -127,11 +127,12 @@ Supprimer les fichiers éventuellement extraits (`--dump`) et les sorties CSV. C
 3. Quelles traces de la compromission la mémoire révèle-t-elle qui seraient absentes du disque, et inversement ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-A2.html">⬅️ Précédent</a>
-    </span> 
+    </span>
     <span style="float: right;">
         <a href="Lab_31-A4.html">Suivant ➡️</a>
     </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>

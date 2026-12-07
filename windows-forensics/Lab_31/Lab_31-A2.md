@@ -155,11 +155,12 @@ Supprimer `C:\Demo\OTRF` à la fin du lab. Les jeux de données ne contiennent q
 3. Quelles limites présentent ces jeux de données pour évaluer une règle de détection (environnement de laboratoire, peu de bruit, durée courte) ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-A1.html">⬅️ Précédent</a>
-    </span> 
+    </span>
     <span style="float: right;">
         <a href="Lab_31-A3.html">Suivant ➡️</a>
     </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>

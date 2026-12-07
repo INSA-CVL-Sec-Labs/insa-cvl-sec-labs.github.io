@@ -132,11 +132,12 @@ Vérifier qu'aucun cliché de test ne subsiste et que les clichés antérieurs a
 4. Quelles protections ou détections reposent sur ces indicateurs (fichiers « canaris », dossiers contrôlés de _Microsoft Defender_, alertes sur le nombre de renommages, sauvegardes hors ligne) ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-A3.html">⬅️ Précédent</a>
-    </span> 
+    </span>
     <span style="float: right;">
         <a href="Lab_31-A5.html">Suivant ➡️</a>
     </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>

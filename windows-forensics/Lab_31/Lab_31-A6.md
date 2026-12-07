@@ -86,8 +86,9 @@ Les outils de télémaintenance (_Remote Monitoring and Management_, RMM, et log
 4. Comparer la version portable et la version installée : laquelle laisse le moins de traces, et lesquelles subsistent dans les deux cas ?
 
 ---
-<p> 
+<p style="text-align: center;">
     <span style="float: left;">
         <a href="Lab_31-A5.html">⬅️ Précédent</a>
-    </span> 
+    </span>
+    <a href="../">🏠 Accueil du cours</a>
 </p>
