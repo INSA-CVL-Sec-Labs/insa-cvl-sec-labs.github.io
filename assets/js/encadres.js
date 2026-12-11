@@ -2,6 +2,7 @@
  * Encadrés des blocs repliables, selon leur intitulé (<summary>) :
  * « Astuce », « Aide » en bleu ; « Solution » en vert ; les autres en gris.
  * Chaque bloc <pre> reçoit une icône pour copier son contenu.
+ * Les labs « (optionnel) » sont grisés dans les listes.
  */
 (function () {
   "use strict";
@@ -12,6 +13,11 @@
     d.classList.add("encadre");
     if (/^solution/i.test(intitule)) d.classList.add("encadre-solution");
     else if (/^(astuce|aide|indice)/i.test(intitule)) d.classList.add("encadre-astuce");
+  });
+
+  // Labs optionnels grisés dans les listes (accueil des cours)
+  document.querySelectorAll(".markdown-body li > a").forEach(function (a) {
+    if (/\(optionnel\)/i.test(a.textContent)) a.parentNode.classList.add("lab-optionnel");
   });
 
   // --- Copie des blocs <pre> ---------------------------------------------------
